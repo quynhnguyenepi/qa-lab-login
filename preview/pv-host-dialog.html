@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>QA Lab - PV host dialog</title>
+<script src="https://cdn.optimizely.com/js/4868003032989696.js"></script>
+<style>body{font-family:sans-serif;margin:0}#promo-banner{height:48px;background:#ffe9a8;padding:12px}
+@media (max-width:600px){.desktop-only{display:none}}</style></head><body>
+<div id="promo-banner">Free shipping this week</div><h1 id="hero-title">QA Lab</h1>
+<a id="cta-primary" href="#">Buy now</a><p id="price">$10</p>
+<section><h2>Features</h2><p>Fast</p></section><section><h2>FAQ</h2><p>Answers</p></section>
+<div class="desktop-only" id="desktop-note">Desktop only note</div>
+<button id="open-host-dialog" type="button">Open host dialog</button>
+<button id="open-host-popover" type="button" popovertarget="host-popover">Open host popover</button>
+<dialog id="host-dialog"><p>Host page modal dialog</p><button id="close-host-dialog" type="button">Close</button></dialog>
+<div id="host-popover" popover><p>Host page popover</p></div>
+<script>
+document.getElementById('open-host-dialog').addEventListener('click',function(){document.getElementById('host-dialog').showModal()});
+document.getElementById('close-host-dialog').addEventListener('click',function(){document.getElementById('host-dialog').close()});
+</script>
+</body></html>
